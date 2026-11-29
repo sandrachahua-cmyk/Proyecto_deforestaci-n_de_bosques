@@ -131,6 +131,10 @@ def aplicar_estilos_mapa():
             color: #000000;
             overflow-x: hidden;
         }
+        /* Color del selector de año */
+        .stApp {
+            --primary-color: #D2B48C;
+        }
 
         [data-testid="stMain"] {
             overflow-x: hidden;
@@ -217,7 +221,7 @@ def aplicar_estilos_mapa():
         /* SUBTÍTULOS NUMERADOS */
 
         .subtitulo-mapa {
-            color: #314B36;
+            color: #000000 !important;
             font-size: 19px;
             font-weight: 700;
             letter-spacing: 1px;
@@ -294,9 +298,9 @@ def aplicar_estilos_mapa():
         /* PERIODO SELECCIONADO */
 
         .periodo-mapa {
-            background-color: #E3EDE1;
-            border: 1px solid #C5D6C2;
-            color: #314B36;
+            background-color: #D2B48C;
+            border: 1px solid #000000;
+            color: #000000;
             padding: 12px 18px;
             border-radius: 8px;
             font-size: 15px;
@@ -340,7 +344,29 @@ def aplicar_estilos_mapa():
         }
 
         .stMarkdown h3 {
-            color: #243B2B !important;
+            color: #000000 !important;
+        }
+        
+        /* RECUADROS INFORMATIVOS */
+
+        [data-testid="stAlert"] {
+            background-color: #D2B48C !important;
+            border: 1px solid #000000 !important;
+            border-radius: 12px !important;
+            box-shadow: none !important;
+            color: #000000 !important;
+        }
+
+        [data-testid="stAlert"] > div {
+            background: transparent !important;
+            border: none !important;
+            color: #000000 !important;
+        }
+
+        [data-testid="stAlert"] p,
+        [data-testid="stAlert"] span,
+        [data-testid="stAlert"] div {
+            color: #000000 !important;
         }
 
         /* PANTALLAS PEQUEÑAS */
@@ -493,7 +519,7 @@ def mostrar_mapa():
     )
 
     anio = st.slider(
-        "Año final del periodo:",
+        "AÑO FINAL DEL PERÍODO:",
         min_value=2001,
         max_value=2022,
         value=2022,
@@ -503,7 +529,7 @@ def mostrar_mapa():
 
     st.html(
         '<div class="periodo-mapa">'
-        f'Periodo acumulado: 2001 – {anio}'
+        f'PERÍODO ACUMULADO: 2001 – {anio}'
         '</div>'
     )
 
