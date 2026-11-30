@@ -380,23 +380,7 @@ def mostrar_conservacion():
 
     st.divider()
 
-    with st.container(border=True):
-
-        st.subheader("Conservación y monitoreo en el Perú")
-
-        st.write(
-            "La plataforma GeoBosques del Ministerio del Ambiente "
-            "permite consultar información sobre la cobertura "
-            "forestal, la pérdida de bosque y las alertas "
-            "tempranas de deforestación."
-        )
-
-        st.link_button(
-            "Explorar la plataforma GeoBosques",
-            "https://geobosques.minam.gob.pe/"
-        )
-
-
+   
 # ==================================================
 # 6. PÁGINA PRINCIPAL
 # ==================================================
