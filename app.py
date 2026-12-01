@@ -127,6 +127,7 @@ if "seccion" not in st.query_params:
     st.query_params["seccion"] = "inicio"
 
 seccion = st.query_params.get("seccion", "inicio")
+seccion = str(seccion).strip().lower()
 
 
 # --------------------------------------------------
@@ -391,7 +392,7 @@ elif seccion == "bosque":
     </style>
 
     <div class="barra-superior">
-        <a href="/?seccion=inicio" target="_top">← Inicio</a>
+        <a href="/" target="_top">← Inicio</a>
     </div>
     """, unsafe_allow_html=True)
 
